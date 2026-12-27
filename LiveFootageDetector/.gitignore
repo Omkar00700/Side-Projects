@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local data and generated output
+*.log
+runs/
+captures/
+recordings/
+saved_faces/
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+.DS_Store
